@@ -1,0 +1,29 @@
+{
+    "quan": {
+        "unlocked_levels": [
+            1,
+            2
+        ],
+        "high_scores": {
+            "1": 175
+        }
+    },
+    "quan1": {
+        "unlocked_levels": [
+            1,
+            2
+        ],
+        "high_scores": {
+            "1": 155
+        }
+    },
+    "Người chơi": {
+        "unlocked_levels": [
+            1,
+            2
+        ],
+        "high_scores": {
+            "1": 120
+        }
+    }
+}
